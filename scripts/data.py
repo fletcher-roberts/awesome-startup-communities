@@ -108,6 +108,7 @@ add(CAT, "Global", "Endeavor network", "Selection-based", [
 CAT = "Bootstrapped, indie & SaaS founders"
 add(CAT, "Global (online)", "Forum", "Free", [
     ("Indie Hackers", "https://www.indiehackers.com", "Bootstrapped founders sharing revenue and lessons", "Long-running forum and interview archive for founders building profitable online businesses."),
+    ("RadarMakers", "https://radarmakers.com/community", "Indie makers sharing launch stories and asking practical questions", "Free catalog of indie products with a community section of launch stories and questions. Reading needs no account, posting needs a free one."),
 ])
 add(CAT, "Global", "Private community + conferences", "Paid ($49/mo or $499/yr as of Nov 2026)", [
     ("MicroConf Connect", "https://microconf.com/connect", "Bootstrapped B2B SaaS founders", "Vetted private community of self-funded SaaS founders, plus mastermind matching and MicroConf conferences."),
