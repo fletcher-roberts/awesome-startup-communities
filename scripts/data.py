@@ -22,6 +22,9 @@ CAT = "Founder networks & peer groups"
 add(CAT, "Global", "Online program + community", "Free", [
     ("Y Combinator Startup School", "https://www.startupschool.org", "First-time founders, idea to pre-seed", "YC's free online program with founder curriculum, weekly progress tracking and access to YC co-founder matching."),
 ])
+add(CAT, "Global", "Builder cohorts", "7% equity if agreed", [
+    ("Creditable", "https://creditable.vc/refer", "Builders who want to join a cohort with peers", "Apply solo or share a private group link and submit separately. Selected builders can join the network through a separate 7% equity agreement."),
+])
 add(CAT, "Global", "Events + chapters", "Free", [
     ("Startup Grind", "https://www.startupgrind.com", "Meeting your local founder scene in person", "Global founder community with chapters in hundreds of cities, fireside chats and an annual global conference."),
     ("Venture Café", "https://venturecafeglobal.org", "Weekly open innovation gatherings", "Free weekly Thursday Gatherings for founders, investors and operators in innovation hubs across several countries."),
