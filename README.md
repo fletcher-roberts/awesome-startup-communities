@@ -163,6 +163,7 @@ Members get weekly funding round breakdowns, a monthly VC research briefing, dec
 
 - [Hacker News](https://news.ycombinator.com) - YC's tech news forum, with Show HN and Launch HN threads where technical products get sharp feedback. Best for: Technical founders and devtools launches. Cost: Free. Region: Global (online).
 - [Product Hunt](https://www.producthunt.com) - Daily launch platform and community of makers, early adopters and investors. Best for: Launching a product and finding early adopters. Cost: Free. Region: Global (online).
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [r/startups](https://www.reddit.com/r/startups) - Large subreddit for startup questions, feedback and discussion. Best for: Open questions about starting and running a startup. Cost: Free. Region: Global (online).
 - [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur) - One of the biggest online entrepreneurship communities, covering all kinds of businesses. Best for: General entrepreneurship discussion. Cost: Free. Region: Global (online).
 - [r/SaaS](https://www.reddit.com/r/SaaS) - Subreddit for software-as-a-service founders and operators. Best for: SaaS founders comparing notes on growth and pricing. Cost: Free. Region: Global (online).
